@@ -1,0 +1,20 @@
+:root{
+  --pt-duration: 400ms;
+  --pt-ease: cubic-bezier(.2,.8,.2,1);
+}
+
+body.preload{
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+body{
+  opacity: 1;
+  transform: none;
+  transition: opacity var(--pt-duration) var(--pt-ease),
+              transform var(--pt-duration) var(--pt-ease);
+}
+
+@media (prefers-reduced-motion: reduce){
+  body, body.preload{ transition: none; transform: none; }
+}

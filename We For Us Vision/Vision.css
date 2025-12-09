@@ -1,0 +1,215 @@
+html{
+  min-height: 100vh;
+  margin: 0;
+  background-image: linear-gradient(135deg, #d39274 0%, #803737 50%, #2e0808 100%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  scroll-behavior: smooth;
+}
+
+.macondo-regular {
+  font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+  font-family: 'Macondo', curisive;
+  color: rgb(43, 43, 43);
+  text-align: center;
+  margin-bottom: 0px;
+  font-size: 100px;
+}
+
+span{
+    color: rgb(248, 181, 135);
+}
+
+
+
+.img-wrap {
+  position: relative;
+  display: fixed;
+  overflow: hidden;
+}
+
+.img-wrap img {
+  display: fixed;
+  width: 200px;
+  height: auto;
+}
+
+@media (max-width: 480px){
+  h1{
+  font-family: 'Macondo', curisive;
+  color: white;
+  text-align: center;
+  margin-bottom: 0px;
+  font-size: 80px;
+}
+  h2{
+    font-family: 'Macondo', cursive;
+    color: white;
+    text-align: center;
+    margin-top: 500px;
+  }
+    .img-tint {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+  width: 200px;
+  height: 204px;
+  border-radius: 15px;
+  margin-left: 25%;
+    }
+    .logo{
+    display: fixed;
+    margin: 20px auto;
+    width: 200px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    image-rendering: crisp-edges;
+    margin-left: 25%;
+}
+#Unity{
+  margin-left: 25px;
+}
+  }
+
+@media (min-width: 600px){
+h2{
+    font-family: 'Macondo', cursive;
+    color: white;
+    text-align: center;
+    margin-top: 485px;
+    }
+    .img-tint {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+  width: 200px;
+  height: 204px;
+  border-radius: 15px;
+  margin-left: 43%;
+}
+.logo{
+    display: fixed;
+    margin: 20px auto;
+    width: 200px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    image-rendering: crisp-edges;
+    margin-left: 43%;
+}
+
+  }  
+  
+  @media (min-width: 481px) and (max-width: 599px){
+    h2{
+    font-family: 'Macondo', cursive;
+    color: white;
+    text-align: center;
+    margin-top: 400px;
+    }
+    .img-tint {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+  width: 200px;
+  height: 204px;
+  border-radius: 15px;
+  margin-left: 35%;
+    }
+    .logo{
+    display: fixed;
+    margin: 20px auto;
+    width: 200px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    image-rendering: crisp-edges;
+    margin-left: 35%;
+  }
+  #Para1{
+    font-size: medium;
+    margin-right: 300px;
+  }
+}
+
+#Para1{
+    font-family: 'Macondo', curisive;
+    color: rgb(68, 68, 68);
+    text-align: left;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: large;
+    }
+
+    .Instruction{
+      font-size: small;
+    }
+
+button{
+    font-family: 'Macondo', curisive;
+    color: rgb(78, 78, 78);
+    border-radius: 15px;
+    background-color: black;
+    width: 300px;
+    height: 50px;
+}
+
+#Unity{
+  display: block;
+  float: left;             
+  margin: 0 2rem 1rem 2rem;
+  width: 400px;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+
+#Para2{
+    font-family: 'Macondo', curisive;
+    color: rgb(80, 80, 80);
+    text-align: left;
+    margin-top: 400px;
+    font-size: large;
+}
+#Woman{
+  display: block;
+  float: right;             
+  margin: 0 2rem 1rem 2rem;
+  width: 400px;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+  margin-top: 300px;
+}
+
+#Button{
+    color: white;
+    font-size: 25px;
+}
+
+#VisionImage{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  border-radius: 40px;
+  margin-top: 50px;}
+
+  p{
+    font-family: 'Macondo', cursive;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: xx-large;
+  }
